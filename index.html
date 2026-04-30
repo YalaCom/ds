@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинотеатр | Discord Сервер</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <span>КИНОТЕАТР</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#games">Игры</a></li>
+                <li><a href="#stats">Статистика</a></li>
+                <li><a href="#rules">Правила</a></li>
+                <li><a href="#team">Команда</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="#" class="btn-discord">
+                    <i class="fab fa-discord"></i>
+                    Войти через Discord
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-блок -->
+    <section id="home" class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-logo animate-pulse">
+                <i class="fas fa-film"></i>
+            </div>
+            <h1 class="glitch" data-text="КИНОТЕАТР">КИНОТЕАТР</h1>
+            <p class="hero-slogan">ТВОЁ МЕСТО ДЛЯ ИГР, ОБЩЕНИЯ И БЕЗУМНЫХ ПОСИДОЛОК</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <span class="counter" data-target="1250">0</span>
+                    <span>Участников</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-circle online-dot"></i>
+                    <span class="counter" data-target="342">0</span>
+                    <span>Онлайн</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-gamepad"></i>
+                    <span class="counter" data-target="15">0</span>
+                    <span>Игр</span>
+                </div>
+            </div>
+            <a href="#" class="btn-join">
+                <i class="fab fa-discord"></i>
+                Присоединиться сейчас
+                <div class="btn-shine"></div>
+            </a>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+        <div class="hero-games-showcase">
+            <div class="game-card floating">
+                <img src="https://images.unsplash.com/photo-1628260412297-a3377e45006f?w=400" alt="GTA">
+                <div class="game-overlay">
+                    <h3>GTA V</h3>
+                </div>
+            </div>
+            <div class="game-card floating delay-1">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400" alt="Dota 2">
+                <div class="game-overlay">
+                    <h3>Dota 2</h3>
+                </div>
+            </div>
+            <div class="game-card floating delay-2">
+                <img src="https://images.unsplash.com/photo-1607988795691-3d0147b43231?w=400" alt="Minecraft">
+                <div class="game-overlay">
+                    <h3>Minecraft</h3>
+                </div>
+            </div>
+            <div class="game-card floating delay-3">
+                <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=400" alt="SAMP">
+                <div class="game-overlay">
+                    <h3>SAMP</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon"><i class="fas fa-info-circle"></i></span>
+                О НАС
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="highlight">"Кинотеатр" — это не просто сервер, это семья!</p>
+                    <p>Мы — дружное сообщество геймеров, которые собрались вместе ради одной цели: находить новых друзей, вместе играть в любимые игры и проводить время с кайфом. Название может сбивать с толку, но у нас нет ничего общего с фильмами — только хардкорный гейминг, мемы и бесконечные посиделки!</p>
+                    <p>У нас ты найдёшь:</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Активное комьюнити из 1000+ участников</li>
+                        <li><i class="fas fa-check-circle"></i> Ежедневные ивенты и турниры</li>
+                        <li><i class="fas fa-check-circle"></i> Адекватную модерацию 24/7</li>
+                        <li><i class="fas fa-check-circle"></i> Уникальных ботов и развлечения</li>
+                        <li><i class="fas fa-check-circle"></i> Голосовые каналы для любых игр</li>
+                        <li><i class="fas fa-check-circle"></i> Помощь новичкам в любых играх</li>
+                    </ul>
+                </div>
+                <div class="about-cards">
+                    <div class="feature-card">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Активное сообщество</h3>
+                        <p>Более 1000 участников, сотни онлайн каждый день</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Турниры</h3>
+                        <p>Еженедельные соревнования с призами</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Уникальные боты</h3>
+                        <p>Собственные боты для музыки, игр и модерации</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Защита 24/7</h3>
+                        <p>Круглосуточная модерация и безопасность</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Игры -->
+    <section id="games" class="games">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon"><i class="fas fa-gamepad"></i></span>
+                ВО ЧТО ИГРАЕМ
+            </h2>
+            <div class="games-grid">
+                <div class="game-item gta">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1628260412297-a3377e45006f?w=600" alt="GTA">
+                        <div class="game-badge">POPULAR</div>
+                    </div>
+                    <div class="game-info">
+                        <h3><i class="fas fa-car"></i> GTA V / SAMP</h3>
+                        <p>Ролевые сервера, гонки, перестрелки и безумные покатушки</p>
+                        <div class="game-tags">
+                            <span>RP</span>
+                            <span>Online</span>
+                            <span>Racing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-item dota">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600" alt="Dota 2">
+                        <div class="game-badge">ESPORTS</div>
+                    </div>
+                    <div class="game-info">
+                        <h3><i class="fas fa-chess"></i> Dota 2</h3>
+                        <p>Командные игры, турбо режимы и кастомки</p>
+                        <div class="game-tags">
+                            <span>MOBA</span>
+                            <span>5v5</span>
+                            <span>Competitive</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-item minecraft">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1607988795691-3d0147b43231?w=600" alt="Minecraft">
+                        <div class="game-badge">SANDBOX</div>
+                    </div>
+                    <div class="game-info">
+                        <h3><i class="fas fa-cube"></i> Minecraft</h3>
+                        <p>Выживание, гриферство, мини-игры и строительство</p>
+                        <div class="game-tags">
+                            <span>Survival</span>
+                            <span>Creative</span>
+                            <span>PVP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-item more">
+                    <div class="game-image">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600" alt="More Games">
+                    </div>
+                    <div class="game-info">
+                        <h3><i class="fas fa-th-large"></i> И многое другое</h3>
+                        <p>CS2, Valorant, Apex Legends, Among Us, Phasmophobia и сотни других игр</p>
+                        <div class="game-tags">
+                            <span>FPS</span>
+                            <span>Horror</span>
+                            <span>Party</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon"><i class="fas fa-chart-line"></i></span>
+                СТАТИСТИКА СЕРВЕРА
+            </h2>
+            <div class="stats-dashboard">
+                <div class="dashboard-main">
+                    <div class="stat-card glow">
+                        <div class="stat-header">
+                            <i class="fas fa-users"></i>
+                            <h3>Всего участников</h3>
+                        </div>
+                        <div class="stat-value counter" data-target="1250">0</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i> +12% за неделю
+                        </div>
+                    </div>
+                    <div class="stat-card glow">
+                        <div class="stat-header">
+                            <i class="fas fa-circle"></i>
+                            <h3>Онлайн сейчас</h3>
+                        </div>
+                        <div class="stat-value counter" data-target="342">0</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-bolt"></i> Пик: 489
+                        </div>
+                    </div>
+                    <div class="stat-card glow">
+                        <div class="stat-header">
+                            <i class="fas fa-comments"></i>
+                            <h3>Сообщений сегодня</h3>
+                        </div>
+                        <div class="stat-value counter" data-target="15420">0</div>
+                        <div class="stat-change positive">
+                            <i class="fas fa-arrow-up"></i> +8% вчера
+                        </div>
+                    </div>
+                    <div class="stat-card glow">
+                        <div class="stat-header">
+                            <i class="fas fa-microphone"></i>
+                            <h3>В голосовых каналах</h3>
+                        </div>
+                        <div class="stat-value counter" data-target="87">0</div>
+                        <div class="stat-change neutral">
+                            <i class="fas fa-minus"></i> Стабильно
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="activity-graph">
+                    <h3><i class="fas fa-chart-bar"></i> Активность за неделю</h3>
+                    <div class="graph-container">
+                        <div class="bar" style="--height: 65%; --day: 'ПН'">
+                            <div class="bar-fill"></div>
+                            <span class="bar-label">ПН</span>
+                        </div>
+                        <div class="bar" style="--height: 78%; --day: 'ВТ'">
+                            <div class="bar-fill"></div>
+                            <span class="bar-label">ВТ</span>
+                        </div>
+                        <div class="bar" style="--height: 82%; --day: 'СР'">
+                            <div class="bar-fill"></div>
+                            <span class="bar-label">СР</span>
+                        </div>
+                        <div class="bar" style="--height: 95%; --day: 'ЧТ'">
+                            <div class="bar-fill"></div>
+                            <span class="bar-label">ЧТ</span>
+                        </div>
+                        <div class="bar" style="--height: 88%; --day: 'ПТ'">
+                            <div class="bar-fill"></div>
+                            <span class="bar-label">ПТ</span>
+                        </div>
+                        <div class="bar" style="--height: 100%; --day: 'СБ'">
+                            <div class="bar-fill"></div>
+                            <span class="bar-label">СБ</span>
+                        </div>
+                        <div class="bar" style="--height: 92%; --day: 'ВС'">
+                            <div class="bar-fill"></div>
+                            <span class="bar-label">ВС</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="top-members">
+                    <h3><i class="fas fa-crown"></i> Топ активных участников</h3>
+                    <div class="members-list">
+                        <div class="member-item rank-1">
+                            <div class="member-avatar">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Nagibator2000" alt="User">
+                                <div class="rank-badge">#1</div>
+                            </div>
+                            <div class="member-info">
+                                <span class="member-name">Nagibator2000</span>
+                                <span class="member-messages">12,450 сообщений</span>
+                            </div>
+                            <div class="member-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 95%"></div>
+                                </div>
+                                <span>LVL 85</span>
+                            </div>
+                        </div>
+                        <div class="member-item rank-2">
+                            <div class="member-avatar">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=ProGamer" alt="User">
+                                <div class="rank-badge">#2</div>
+                            </div>
+                            <div class="member-info">
+                                <span class="member-name">ProGamer</span>
+                                <span class="member-messages">10,892 сообщений</span>
+                            </div>
+                            <div class="member-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 88%"></div>
+                                </div>
+                                <span>LVL 78</span>
+                            </div>
+                        </div>
+                        <div class="member-item rank-3">
+                            <div class="member-avatar">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=NightWolf" alt="User">
+                                <div class="rank-badge">#3</div>
+                            </div>
+                            <div class="member-info">
+                                <span class="member-name">NightWolf</span>
+                                <span class="member-messages">9,234 сообщений</span>
+                            </div>
+                            <div class="member-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 82%"></div>
+                                </div>
+                                <span>LVL 72</span>
+                            </div>
+                        </div>
+                        <div class="member-item">
+                            <div class="member-avatar">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=CyberPunk" alt="User">
+                                <div class="rank-badge">#4</div>
+                            </div>
+                            <div class="member-info">
+                                <span class="member-name">CyberPunk</span>
+                                <span class="member-messages">8,567 сообщений</span>
+                            </div>
+                            <div class="member-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 75%"></div>
+                                </div>
+                                <span>LVL 65</span>
+                            </div>
+                        </div>
+                        <div class="member-item">
+                            <div class="member-avatar">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=ShadowHunter" alt="User">
+                                <div class="rank-badge">#5</div>
+                            </div>
+                            <div class="member-info">
+                                <span class="member-name">ShadowHunter</span>
+                                <span class="member-messages">7,891 сообщений</span>
+                            </div>
+                            <div class="member-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 68%"></div>
+                                </div>
+                                <span>LVL 58</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Правила -->
+    <section id="rules" class="rules">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon"><i class="fas fa-scroll"></i></span>
+                ПРАВИЛА СЕРВЕРА
+            </h2>
+            <div class="rules-container">
+                <div class="rule-category">
+                    <div class="category-header">
+                        <i class="fas fa-comments"></i>
+                        <h3>Общение</h3>
+                    </div>
+                    <div class="rules-list">
+                        <div class="rule-item">
+                            <span class="rule-number">1.1</span>
+                            <p>Уважайте всех участников сервера. Оскорбления, дискриминация и токсичное поведение запрещены.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">1.2</span>
+                            <p>Запрещён спам, флуд и реклама других ресурсов без разрешения администрации.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">1.3</span>
+                            <p>Используйте соответствующие каналы для своих сообщений. Не оффтопьте.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rule-category">
+                    <div class="category-header">
+                        <i class="fas fa-microphone"></i>
+                        <h3>Голосовые каналы</h3>
+                    </div>
+                    <div class="rules-list">
+                        <div class="rule-item">
+                            <span class="rule-number">2.1</span>
+                            <p>Не шумите микрофоном, не используйте звуковые панели без разрешения.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">2.2</span>
+                            <p>Уважайте людей в войсе. Не перебивайте и не мешайте общению.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">2.3</span>
+                            <p>Запрещено включать громкую музыку или неприятные звуки.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rule-category">
+                    <div class="category-header">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>Игровые правила</h3>
+                    </div>
+                    <div class="rules-list">
+                        <div class="rule-item">
+                            <span class="rule-number">3.1</span>
+                            <p>Читы и читерство на игровых серверах запрещены.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">3.2</span>
+                            <p>Уважайте игроков в матчах. Не токсичьте и не фейлите намеренно.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">3.3</span>
+                            <p>Следуйте правилам конкретных игровых серверов (SAMP, Minecraft и т.д.).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rule-category">
+                    <div class="category-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Безопасность</h3>
+                    </div>
+                    <div class="rules-list">
+                        <div class="rule-item">
+                            <span class="rule-number">4.1</span>
+                            <p>Запрещена публикация личной информации (доксинг).</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">4.2</span>
+                            <p>Не переходите по подозрительным ссылкам от неизвестных пользователей.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">4.3</span>
+                            <p>При возникновении проблем обращайтесь к модерации через тикеты.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Команда -->
+    <section id="team" class="team">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon"><i class="fas fa-user-shield"></i></span>
+                КОМАНДА ПРОЕКТА
+            </h2>
+            <div class="team-grid">
+                <div class="team-member founder">
+                    <div class="member-card">
+                        <div class="avatar-container">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Founder" alt="Founder">
+                            <div class="status-indicator online"></div>
+                        </div>
+                        <div class="member-role founder-badge">
+                            <i class="fas fa-crown"></i>
+                            Основатель
+                        </div>
+                        <h3>KinoBoss</h3>
+                        <p>Создатель и владелец сервера. Всегда рад помочь!</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-discord"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-member admin">
+                    <div class="member-card">
+                        <div class="avatar-container">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Admin1" alt="Admin">
+                            <div class="status-indicator online"></div>
+                        </div>
+                        <div class="member-role admin-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            Главный админ
+                        </div>
+                        <h3>ShadowMaster</h3>
+                        <p>Отвечает за модерацию и порядок на сервере.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-discord"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-member admin">
+                    <div class="member-card">
+                        <div class="avatar-container">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Admin2" alt="Admin">
+                            <div class="status-indicator busy"></div>
+                        </div>
+                        <div class="member-role admin-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            Админ
+                        </div>
+                        <h3>NightHawk</h3>
+                        <p>Организатор ивентов и турниров.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-discord"></i></a>
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-member moderator">
+                    <div class="member-card">
+                        <div class="avatar-container">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mod1" alt="Moderator">
+                            <div class="status-indicator online"></div>
+                        </div>
+                        <div class="member-role mod-badge">
+                            <i class="fas fa-user-shield"></i>
+                            Модератор
+                        </div>
+                        <h3>CyberGuard</h3>
+                        <p>Следит за чатом и помогает новичкам.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-discord"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-member moderator">
+                    <div class="member-card">
+                        <div class="avatar-container">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mod2" alt="Moderator">
+                            <div class="status-indicator idle"></div>
+                        </div>
+                        <div class="member-role mod-badge">
+                            <i class="fas fa-user-shield"></i>
+                            Модератор
+                        </div>
+                        <h3>PixelKnight</h3>
+                        <p>Помощник в технических вопросах.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-discord"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-member helper">
+                    <div class="member-card">
+                        <div class="avatar-container">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Helper" alt="Helper">
+                            <div class="status-indicator offline"></div>
+                        </div>
+                        <div class="member-role helper-badge">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            Хелпер
+                        </div>
+                        <h3>StarHelper</h3>
+                        <p>Всегда готов ответить на вопросы.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-discord"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="join-team">
+                <h3>Хочешь в команду?</h3>
+                <p>Мы всегда ищем активных и ответственных людей!</p>
+                <a href="#" class="btn-apply">
+                    <i class="fas fa-paper-plane"></i>
+                    Подать заявку
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon"><i class="fas fa-question-circle"></i></span>
+                ЧАСТЫЕ ВОПРОСЫ
+            </h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как попасть на сервер?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Просто нажмите кнопку "Присоединиться" вверху сайта или перейдите по ссылке-приглашению в Discord. После принятия правил вы получите доступ ко всем каналам!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как получить роль?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Большинство ролей выдаются автоматически за активность. Некоторые роли можно выбрать в канале #роли. Особые роли выдаются за участие в ивентах или покупку доната.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Что делать если меня оскорбляют?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Не отвечайте агрессией! Создайте тикет в канале #поддержка или напишите любому модератору. Мы разберёмся в ситуации максимально быстро.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как стать модератором?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Следите за объявлениями о наборе в канале #новости. Когда откроется набор, подайте заявку через специальную форму. Мы ценим активность, адекватность и желание помогать!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Можно ли рекламировать свой проект?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Реклама возможна только после согласования с администрацией. Напишите в личные сообщения основателю или главному админу для обсуждения условий партнёрства.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Какие игры популярны на сервере?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Самые популярные: GTA V/SAMP, Dota 2, Minecraft, CS2. Но у нас играют во всё! От инди-игр до новых ААА-проектов. Главное — компания!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-gamepad"></i>
+                        <span>КИНОТЕАТР</span>
+                    </div>
+                    <p>Лучшее геймерское сообщество в СНГ. Присоединяйся к нам прямо сейчас!</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitch"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#games">Игры</a></li>
+                        <li><a href="#stats">Статистика</a></li>
+                        <li><a href="#rules">Правила</a></li>
+                        <li><a href="#team">Команда</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Партнёры</a></li>
+                        <li><a href="#">Донат</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Статус сервера</h4>
+                    <div class="server-status">
+                        <div class="status-indicator online"></div>
+                        <span>Сервер онлайн</span>
+                    </div>
+                    <div class="online-count">
+                        <i class="fas fa-users"></i>
+                        <span class="counter" data-target="342">0</span> онлайн
+                    </div>
+                    <a href="#" class="btn-footer-discord">
+                        <i class="fab fa-discord"></i>
+                        Перейти в Discord
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Кинотеатр. Все права защищены.</p>
+                <p>Сделано с <i class="fas fa-heart"></i> для геймеров</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка наверх -->
+    <button class="scroll-to-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
